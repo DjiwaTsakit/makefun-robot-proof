@@ -7,6 +7,8 @@
 // insect, and does not break its own laptop over it. The dent is physical,
 // specific, embarrassing, and impossible to fake from a prompt: it is the
 // kind of damage only a tired human with a mosquito problem can produce.
+// And it proves humanness twice over: the bad decision (slam the laptop)
+// and the worse decision (not opening the window) in one sentence.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
